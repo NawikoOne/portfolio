@@ -1,0 +1,92 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}</style>
+<title>NawikoOne portfolio</title>
+<meta name="claude:search" content="Portfolio of Roblox scripter NawikoOne with two gameplay videos, combat and hide and seek, three Roblox games he assisted on, availability and Discord contact. Dark game-style page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: hero with Luau profile card, large video clips, game cards, contact panel */
+:root{color-scheme:dark;--bg:#0b0e17;--card:#141927;--fg:#eef1fa;--mut:#9aa5c0;--line:#262e45;--acc:#ffd83d;--blue:#6ea8ff;--green:#7ee2a8;--on:#14120a;
+--head:'Chakra Petch',system-ui,sans-serif;--body:Inter,system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+body{color:var(--fg);font:16px/1.6 var(--body);background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 48px;background-image:linear-gradient(rgba(110,168,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(110,168,255,.07) 1px,transparent 1px);background-size:48px 48px}
+main{max-width:960px;margin:0 auto;padding-block:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:64px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;overflow-wrap:anywhere}
+h1{font-size:clamp(2.8rem,11vw,5.5rem)}
+h1 span{color:var(--acc)}
+h2{font-size:1.8rem;margin-bottom:20px}
+p{margin:10px 0 0}
+.mut{color:var(--mut)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:32px;align-items:center}
+.hero>*{min-width:0}
+pre{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;font:14px/1.8 var(--mono);overflow-x:auto}
+.k{color:var(--blue)}.s{color:var(--green)}
+.clips{display:flex;flex-direction:column;gap:28px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+figcaption{padding:14px 18px;font:700 1.15rem var(--head)}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+li:hover{transform:translateY(-4px);border-color:var(--acc)}
+li h3{font-size:1.25rem}
+li p{flex:1}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+a,button{font:600 .9rem var(--body);border-radius:8px;padding:9px 16px;border:1px solid var(--line);color:var(--fg);background:transparent;text-decoration:none;cursor:pointer}
+.main{background:var(--acc);border-color:var(--acc);color:var(--on)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+dt{color:var(--mut)}dd{margin:0;min-width:0}
+@media (prefers-reduced-motion:reduce){li{transition:none}}
+</style>
+<main>
+<header class="hero">
+<div>
+<h1>Nawiko<span>One</span></h1>
+<p class="mut">Roblox scripter. I assisted the lead scripter on three games as paid work.</p>
+<div class="links"><a class="main" href="#clips">Watch clips</a><a href="#contact">Contact me</a></div>
+</div>
+<pre><span class="k">local</span> NawikoOne = {
+  role = <span class="s">"scripter"</span>,
+  timezone = <span class="s">"UTC+2"</span>,
+  time = <span class="s">"1 hour a day"</span>,
+  payment = <span class="s">"upfront / per task"</span>,
+}
+<span class="k">return</span> NawikoOne</pre>
+</header>
+<section id="clips">
+<h2>Gameplay clips</h2>
+<div class="clips">
+<figure><video controls playsinline preload="metadata" src="combat.mp4" poster="combat.jpg"></video><figcaption>Combat</figcaption></figure>
+<figure><video controls playsinline preload="metadata" src="hide-and-seek.mp4" poster="hide-and-seek.jpg"></video><figcaption>Hide and seek</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Games I worked on</h2>
+<ul>
+<li><h3>[FPS] Trickshot Arena</h3><p class="mut">Assistant scripter. Sniper and knife shooter with parkour, by Scopeworks.</p>
+<div class="links"><a class="main" href="https://www.roblox.com/games/83309363449395/Trickshot-Arena">Open game</a><a href="https://www.roblox.com/communities/411967907">Group</a></div></li>
+<li><h3>Build a Bike Park</h3><p class="mut">Assistant scripter. Build a park, ride it and do tricks, by My Bike Productions!</p>
+<div class="links"><a class="main" href="https://www.roblox.com/games/86572984511049/Build-a-Bike-Park">Open game</a><a href="https://www.roblox.com/communities/259513846">Group</a></div></li>
+<li><h3>Huss For Eggs</h3><p class="mut">Assistant scripter. Take eggs from guards and hatch pets, by Natrix Games.</p>
+<div class="links"><a class="main" href="https://www.roblox.com/games/116567001489742/Huss-For-Eggs">Open game</a><a href="https://www.roblox.com/communities/426152158">Group</a></div></li>
+</ul>
+</section>
+<section id="contact">
+<h2>Work with me</h2>
+<dl>
+<dt>Discord</dt><dd><span id="nick">Xexero1.2</span> <button id="copy" type="button">Copy</button></dd>
+<dt>Time</dt><dd>About 1 hour a day</dd>
+<dt>Timezone</dt><dd>UTC+2 (Ukraine)</dd>
+<dt>Payment</dt><dd>Upfront or per task</dd>
+</dl>
+</section>
+</main>
+<script>
+const b=document.getElementById('copy'),n=document.getElementById('nick');
+b.onclick=()=>{const sel=()=>getSelection().selectAllChildren(n);
+try{navigator.clipboard.writeText(n.textContent).then(()=>b.textContent='Copied',sel)}catch(e){sel()}};
+const v=[...document.querySelectorAll('video')];
+v.forEach(x=>x.addEventListener('play',()=>v.forEach(y=>y!==x&&y.pause())));
+</script>
